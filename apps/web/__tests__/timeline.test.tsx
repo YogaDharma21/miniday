@@ -3,7 +3,7 @@ import { render, screen, fireEvent, waitFor } from "@testing-library/react"
 import { afterAll, beforeEach, describe, expect, it, vi } from "vitest"
 import { useQuery } from "convex/react"
 import Timeline from "@/components/timeline"
-import { isoDay, type DayEntry } from "@/lib/daystitch"
+import { isoDay, type DayEntry } from "@/lib/miniday"
 
 const mockToggleDone = vi.fn()
 const mockUseMutation = vi.fn()

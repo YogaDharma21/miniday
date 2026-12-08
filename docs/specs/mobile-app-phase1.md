@@ -1,14 +1,14 @@
 ## Problem Statement
 
-Users of DayStitch rely on the web application to organize their daily schedule with events and tasks. However, when away from their desk, accessing DayStitch via a mobile browser lacks the speed, ergonomics, offline responsiveness, and touch-first interactions of a native app. Users need a mobile app on their phone that provides immediate access to their daily timeline, lets them tick off tasks with a single tap, and enables quick capture of new events and tasks on the go.
+Users of MiniDay rely on the web application to organize their daily schedule with events and tasks. However, when away from their desk, accessing MiniDay via a mobile browser lacks the speed, ergonomics, offline responsiveness, and touch-first interactions of a native app. Users need a mobile app on their phone that provides immediate access to their daily timeline, lets them tick off tasks with a single tap, and enables quick capture of new events and tasks on the go.
 
 ## Solution
 
-A native mobile client built with Expo, Expo Router, and NativeWind that connects directly to the existing DayStitch Convex backend and Clerk authentication service. The mobile client presents a fluid, touch-optimized timeline grouped by month, week, and day, allows one-tap task completion toggling, provides a modal bottom sheet for creating, editing, and deleting entries, and offers jump-to-today navigation.
+A native mobile client built with Expo, Expo Router, and NativeWind that connects directly to the existing MiniDay Convex backend and Clerk authentication service. The mobile client presents a fluid, touch-optimized timeline grouped by month, week, and day, allows one-tap task completion toggling, provides a modal bottom sheet for creating, editing, and deleting entries, and offers jump-to-today navigation.
 
 ## User Stories
 
-1. As a user on mobile, I want to authenticate securely with my existing DayStitch account, so that all my entries stay synchronized between web and mobile.
+1. As a user on mobile, I want to authenticate securely with my existing MiniDay account, so that all my entries stay synchronized between web and mobile.
 2. As a user on mobile, I want to stay signed in securely across app restarts, so that I do not have to enter my credentials every time I open the app.
 3. As a user on mobile, I want to see a clear loading screen while my session and data initialize, so that the app feels responsive and stable.
 4. As an unauthenticated user, I want to see a sign-in screen, so that I can log in to access my private planner data.

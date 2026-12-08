@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text } from "react-native";
-import { weekLabel } from "../../lib/daystitch";
+import { weekLabel } from "../../lib/miniday";
 
 interface WeekHeaderProps {
   sun: Date;

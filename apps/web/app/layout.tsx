@@ -15,8 +15,8 @@ const fontMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "DayStitch",
-  description: "Stitch your days together.",
+  title: "MiniDay",
+  description: "Your tasks and events in one continuous timeline.",
 }
 
 const clerkPublishableKey = process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY

@@ -5,7 +5,7 @@ import { useAuth } from "@clerk/nextjs"
 import { SignInButton, UserButton } from "@clerk/nextjs"
 import { ArrowRight } from "lucide-react"
 import { Button } from "@workspace/ui/components/button"
-import DaystitchTimeline, { TimelineLoading } from "@/components/timeline"
+import MiniDayTimeline, { TimelineLoading } from "@/components/timeline"
 import LandingPage from "@/components/landing-page"
 
 function SkeletonShape({ className }: { className: string }) {
@@ -24,7 +24,7 @@ function ShellLoading() {
       aria-busy="true"
       className="mx-auto flex min-h-svh w-full max-w-[1000px] flex-col"
     >
-      <p className="sr-only">Loading DayStitch…</p>
+      <p className="sr-only">Loading MiniDay…</p>
       {/* Same sticky header row as the timeline, so nothing moves when the
           real header takes over. Right-hand circles get gray stand-ins:
           Search, Today, and Clerk's UserButton. */}
@@ -61,7 +61,7 @@ function SignedOutGate() {
             size="lg"
             className="group flex h-12 items-center gap-2.5 rounded-full px-8 text-base font-semibold transition-all duration-300 active:scale-95"
           >
-            <span>Start Stitching Your Days</span>
+            <span>Start Planning Your Days</span>
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
           </Button>
         </SignInButton>
@@ -76,7 +76,7 @@ function AppShell() {
       <main className="flex flex-1 flex-col">
         {/* The account menu rides in the timeline's sticky header, next to
             Today, so it stays reachable at any scroll position. */}
-        <DaystitchTimeline accountSlot={<UserButton />} />
+        <MiniDayTimeline accountSlot={<UserButton />} />
       </main>
     </div>
   )
@@ -109,7 +109,7 @@ function useHasSessionCookie() {
 
 // Clerk Core 3 removed the <SignedIn>/<SignedOut>/<ClerkLoaded>/<ClerkLoading>
 // control components, so the shell branches on useAuth directly.
-export default function DaystitchShell() {
+export default function MiniDayShell() {
   const { isLoaded, isSignedIn } = useAuth()
   const hasSession = useHasSessionCookie()
 
