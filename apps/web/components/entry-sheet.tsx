@@ -19,7 +19,7 @@ import {
   validateEntryDraft,
   type DayEntry,
   type EntryType,
-} from "@/lib/daystitch";
+} from "@/lib/miniday";
 import {
   createEntryMutation,
   removeEntryMutation,

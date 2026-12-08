@@ -19,7 +19,7 @@ import {
   sundaysOfMonth,
   type DayEntry,
   type TimelineFilter,
-} from "../../lib/daystitch";
+} from "../../lib/miniday";
 import { listRangeQuery, toggleDoneMutation } from "../../lib/entries-api";
 import { MonthBanner } from "./month-banner";
 import { FilterBar } from "./filter-bar";

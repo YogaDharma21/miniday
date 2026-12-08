@@ -2,7 +2,7 @@ import React, { act } from "react";
 import { render, screen, within, fireEvent, waitFor } from "@testing-library/react-native";
 import { useQuery } from "convex/react";
 import { TimelineScreen } from "@/components/timeline/timeline-screen";
-import { isoDay, type DayEntry } from "@/lib/daystitch";
+import { isoDay, type DayEntry } from "@/lib/miniday";
 import {
   createEntryMutation,
   updateEntryMutation,

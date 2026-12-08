@@ -46,7 +46,7 @@ export default function LandingPage({
     },
     {
       id: "t2",
-      title: "Ship DayStitch release update",
+      title: "Ship MiniDay release update",
       time: "2:15 PM",
       loc: "Workspace",
       type: "task" as const,
@@ -91,7 +91,7 @@ export default function LandingPage({
       onClick={handleFallbackClick}
       className="group flex h-12 items-center gap-2.5 rounded-full px-8 text-base font-semibold transition-all duration-300 active:scale-95"
     >
-      <span>Start Stitching Your Days</span>
+      <span>Start Planning Your Days</span>
       <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
     </Button>
   )
@@ -102,7 +102,7 @@ export default function LandingPage({
 
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-background text-foreground selection:bg-primary/20 selection:text-primary">
-      {/* Background ambient lighting and subtle stitch grid */}
+      {/* Background ambient lighting and subtle grid */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
@@ -179,10 +179,10 @@ export default function LandingPage({
           <div className="flex items-center gap-3">
             <img
               src="/icon-192.png"
-              alt="DayStitch"
+              alt="MiniDay"
               className="size-8 rounded-lg shadow-xs"
             />
-            <span className="text-lg font-semibold tracking-tight text-foreground">DayStitch</span>
+            <span className="text-lg font-semibold tracking-tight text-foreground">MiniDay</span>
           </div>
 
           <div className="flex items-center gap-3">{headerAction}</div>
@@ -194,7 +194,7 @@ export default function LandingPage({
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
           {/* Hero title */}
           <h1 className="text-4xl leading-[1.1] font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-            Stitch your days together,{" "}
+            Plan your days together,{" "}
             <span className="mt-1 block text-muted-foreground sm:mt-2">
               without the clutter.
             </span>
@@ -203,7 +203,7 @@ export default function LandingPage({
           {/* Subtitle */}
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             Calendars isolate your schedule into fragmented boxes. Todo lists
-            lose time context. DayStitch weaves your tasks, events, and focus
+            lose time context. MiniDay brings your tasks, events, and focus
             into one continuous stream.
           </p>
 
@@ -351,12 +351,12 @@ export default function LandingPage({
           <div className="flex items-center gap-2 font-semibold text-foreground">
             <img
               src="/icon-192.png"
-              alt="DayStitch"
+              alt="MiniDay"
               className="size-5 rounded"
             />
-            <span>DayStitch</span>
+            <span>MiniDay</span>
           </div>
-          <div>&copy; {new Date().getFullYear()} DayStitch</div>
+          <div>&copy; {new Date().getFullYear()} MiniDay</div>
         </div>
       </footer>
     </div>

@@ -53,7 +53,7 @@ describe("AuthGate", () => {
       </AuthGate>
     );
 
-    expect(screen.getByText("Loading DayStitch...")).toBeTruthy();
+    expect(screen.getByText("Loading MiniDay...")).toBeTruthy();
     expect(screen.queryByText("Protected Content")).toBeNull();
   });
 
@@ -72,7 +72,7 @@ describe("AuthGate", () => {
       </AuthGate>
     );
 
-    expect(screen.getByText("Sign In to DayStitch")).toBeTruthy();
+    expect(screen.getByText("Sign In to MiniDay")).toBeTruthy();
     expect(screen.getByTestId("sign-in-button")).toBeTruthy();
     expect(screen.getByText("Sign In with Google")).toBeTruthy();
     expect(screen.queryByText("Protected Content")).toBeNull();

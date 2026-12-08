@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react"
 import { useMutation } from "convex/react"
 
 import type { Id } from "@/convex/_generated/dataModel"
-import type { DayEntry } from "./daystitch"
+import type { DayEntry } from "./miniday"
 import { DelayedDeletionManager } from "./delayed-deletion"
 import { removeEntryMutation } from "./entries-api"
 

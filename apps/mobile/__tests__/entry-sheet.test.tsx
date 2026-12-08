@@ -6,7 +6,7 @@ import {
   updateEntryMutation,
   removeEntryMutation,
 } from "@/lib/entries-api";
-import type { DayEntry } from "@/lib/daystitch";
+import type { DayEntry } from "@/lib/miniday";
 
 const mockCreate = jest.fn();
 const mockUpdate = jest.fn();

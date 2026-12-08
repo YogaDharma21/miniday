@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, Pressable, type LayoutChangeEvent } from "react-native";
-import { isoDay, sortEntries, type DayEntry } from "../../lib/daystitch";
+import { isoDay, sortEntries, type DayEntry } from "../../lib/miniday";
 import { EventCard } from "./event-card";
 import { TaskCard } from "./task-card";
 

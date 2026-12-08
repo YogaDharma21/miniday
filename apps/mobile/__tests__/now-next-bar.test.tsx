@@ -1,7 +1,7 @@
 import React, { act } from "react";
 import { render, screen, fireEvent, cleanup } from "@testing-library/react-native";
 import { NowNextBar } from "@/components/timeline/now-next-bar";
-import type { DayEntry } from "@/lib/daystitch";
+import type { DayEntry } from "@/lib/miniday";
 
 describe("NowNextBar mobile component", () => {
   const onSelectEntry = jest.fn();
