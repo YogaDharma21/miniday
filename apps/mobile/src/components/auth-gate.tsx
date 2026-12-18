@@ -1,5 +1,5 @@
-import React, { useCallback, useState } from "react";
-import { View, Text, Pressable, ActivityIndicator } from "react-native";
+import React, { useCallback, useEffect, useState } from "react";
+import { View, Text, Pressable, ActivityIndicator, Image } from "react-native";
 import { useConvexAuth } from "convex/react";
 import { useUser, useClerk, useSSO } from "@clerk/expo";
 import * as WebBrowser from "expo-web-browser";
@@ -9,14 +9,25 @@ WebBrowser.maybeCompleteAuthSession();
 interface AuthGateProps {
   children?: React.ReactNode;
   onSignIn?: () => void;
+  onRetry?: () => void;
 }
 
-export function AuthGate({ children, onSignIn }: AuthGateProps) {
+export function AuthGate({ children, onSignIn, onRetry }: AuthGateProps) {
   const { isAuthenticated, isLoading } = useConvexAuth();
   const { user } = useUser();
   const { signOut } = useClerk();
   const { startSSOFlow } = useSSO();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [timedOut, setTimedOut] = useState(false);
+
+  useEffect(() => {
+    if (!isLoading) {
+      setTimedOut(false);
+      return;
+    }
+    const timer = setTimeout(() => setTimedOut(true), 12000);
+    return () => clearTimeout(timer);
+  }, [isLoading]);
 
   const handleSignIn = useCallback(async () => {
     if (onSignIn) {
@@ -42,8 +53,21 @@ export function AuthGate({ children, onSignIn }: AuthGateProps) {
   if (isLoading) {
     return (
       <View className="flex-1 items-center justify-center bg-background p-6">
+        <Image
+          source={require("../../assets/images/splash-icon-dark.png")}
+          style={{ width: 64, height: 64, marginBottom: 16 }}
+          resizeMode="contain"
+        />
         <ActivityIndicator size="large" color="#f4f4f2" />
         <Text className="mt-4 text-sm text-muted-foreground">Loading MiniDay...</Text>
+        {timedOut && onRetry ? (
+          <Pressable
+            onPress={onRetry}
+            className="mt-6 rounded-xl border border-border bg-card px-5 py-2.5 active:opacity-80"
+          >
+            <Text className="text-sm font-medium text-foreground">Retry connection</Text>
+          </Pressable>
+        ) : null}
       </View>
     );
   }
