@@ -55,7 +55,7 @@ function ClerkErrorOverlay({ onRetry }: { onRetry: () => void }) {
           Connection issue
         </Text>
         <Text className="mt-2 text-center text-sm text-muted-foreground">
-          Could not connect to DayStitch authentication. Check your internet connection and try again.
+          Could not connect to MiniDay authentication. Check your internet connection and try again.
         </Text>
         <Pressable
           onPress={onRetry}

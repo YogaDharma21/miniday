@@ -16,7 +16,7 @@ import {
   type DayEntry,
   type EntryDraft,
   type EntryType,
-} from "../../lib/daystitch";
+} from "../../lib/miniday";
 import {
   createEntryMutation,
   removeEntryMutation,

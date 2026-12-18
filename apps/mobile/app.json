@@ -1,17 +1,17 @@
 {
   "expo": {
-    "name": "DayStitch",
-    "slug": "daystitchs",
+    "name": "MiniDay",
+    "slug": "miniday",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "daystitchs",
+    "scheme": "miniday",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
     "android": {
-      "package": "com.yogacode.daystitchs",
+      "package": "com.yogacode.miniday",
       "adaptiveIcon": {
         "backgroundColor": "#08090b",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

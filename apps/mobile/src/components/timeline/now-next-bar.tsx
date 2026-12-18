@@ -4,7 +4,7 @@ import {
   fmtRange,
   getNowAndNext,
   type DayEntry,
-} from "../../lib/daystitch";
+} from "../../lib/miniday";
 
 export interface NowNextBarProps {
   entries: DayEntry[];

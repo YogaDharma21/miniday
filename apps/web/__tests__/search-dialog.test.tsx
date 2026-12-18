@@ -3,7 +3,7 @@ import { render, screen, fireEvent, act } from "@testing-library/react"
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest"
 import { useQuery } from "convex/react"
 import SearchDialog from "@/components/search-dialog"
-import type { DayEntry } from "@/lib/daystitch"
+import type { DayEntry } from "@/lib/miniday"
 
 vi.mock("convex/react", () => ({
   useQuery: vi.fn(),
@@ -57,7 +57,7 @@ describe("SearchDialog component", () => {
 
     expect(screen.getByTestId("search-dialog")).toBeInTheDocument()
     expect(screen.getByTestId("search-prompt")).toBeInTheDocument()
-    expect(screen.getByText("Search DayStitch")).toBeInTheDocument()
+    expect(screen.getByText("Search MiniDay")).toBeInTheDocument()
   })
 
   it("displays search results after debounced input", () => {

@@ -21,7 +21,7 @@ import {
   DialogTitle,
 } from "@workspace/ui/components/dialog"
 import { Input } from "@workspace/ui/components/input"
-import { parseDay, fmtTime, type DayEntry } from "@/lib/daystitch"
+import { parseDay, fmtTime, type DayEntry } from "@/lib/miniday"
 import { searchEntriesQuery } from "@/lib/entries-api"
 
 function highlightMatches(text: string, term: string) {
@@ -195,7 +195,7 @@ export default function SearchDialog({
               className="flex flex-col items-center justify-center px-4 py-10 text-center text-sm text-muted-foreground"
             >
               <Command className="mb-2 size-8 text-subtle-foreground" />
-              <p className="font-medium text-foreground">Search DayStitch</p>
+              <p className="font-medium text-foreground">Search MiniDay</p>
               <p className="mt-1 max-w-xs text-xs text-muted-foreground">
                 Quickly jump to any event or task across your entire timeline.
               </p>

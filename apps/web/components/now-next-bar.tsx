@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { fmtRange, getNowAndNext, type DayEntry } from "@/lib/daystitch"
+import { fmtRange, getNowAndNext, type DayEntry } from "@/lib/miniday"
 
 interface NowNextBarProps {
   entries: DayEntry[]

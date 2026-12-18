@@ -59,7 +59,7 @@ export function AuthGate({ children, onSignIn, onRetry }: AuthGateProps) {
           resizeMode="contain"
         />
         <ActivityIndicator size="large" color="#f4f4f2" />
-        <Text className="mt-4 text-sm text-muted-foreground">Loading DayStitch...</Text>
+        <Text className="mt-4 text-sm text-muted-foreground">Loading MiniDay...</Text>
         {timedOut && onRetry ? (
           <Pressable
             onPress={onRetry}
@@ -76,9 +76,9 @@ export function AuthGate({ children, onSignIn, onRetry }: AuthGateProps) {
     return (
       <View className="flex-1 items-center justify-center bg-background p-6" testID="sign-in-view">
         <View className="w-full max-w-sm rounded-3xl border border-border bg-card p-8 items-center shadow-2xl">
-          <Text className="text-2xl font-bold text-foreground tracking-tight">DayStitch</Text>
+          <Text className="text-2xl font-bold text-foreground tracking-tight">MiniDay</Text>
           <Text className="mt-2 text-center text-sm text-muted-foreground">
-            Sign In to DayStitch
+            Sign In to MiniDay
           </Text>
           <Pressable
             testID="sign-in-button"
@@ -109,7 +109,7 @@ export function AuthGate({ children, onSignIn, onRetry }: AuthGateProps) {
     <View className="flex-1 bg-background" testID="authenticated-shell">
       <View className="flex-row items-center justify-between border-b border-border px-4 py-3 bg-card">
         <View className="flex-1 mr-2">
-          <Text className="text-xs text-muted-foreground">DayStitch</Text>
+          <Text className="text-xs text-muted-foreground">MiniDay</Text>
           <Text className="text-sm font-medium text-foreground" numberOfLines={1}>
             Signed in as {userIdentifier}
           </Text>
