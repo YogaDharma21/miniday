@@ -2,7 +2,7 @@ import React from "react"
 import { render, screen, fireEvent } from "@testing-library/react"
 import { describe, expect, it, vi } from "vitest"
 import NowNextBar from "@/components/now-next-bar"
-import type { DayEntry } from "@/lib/daystitch"
+import type { DayEntry } from "@/lib/miniday"
 
 describe("NowNextBar component", () => {
   const onSelectEntry = vi.fn()

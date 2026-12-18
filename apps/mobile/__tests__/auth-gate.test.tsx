@@ -53,7 +53,7 @@ describe("AuthGate", () => {
       </AuthGate>
     );
 
-    expect(screen.getByText("Loading DayStitch...")).toBeTruthy();
+    expect(screen.getByText("Loading MiniDay...")).toBeTruthy();
     expect(screen.queryByText("Protected Content")).toBeNull();
   });
 
@@ -80,11 +80,14 @@ describe("AuthGate", () => {
     expect(screen.queryByText("Protected Content")).toBeNull();
 
     const taskToggle = screen.getByTestId("specimen-task-toggle");
-    expect(taskToggle.props.accessibilityState).toEqual({ checked: false });
-    fireEvent.press(taskToggle);
-    expect(screen.getByTestId("specimen-task-toggle").props.accessibilityState).toEqual({
-      checked: true,
+    expect(taskToggle.props.accessibilityState?.checked).toBe(false);
+    await act(async () => {
+      fireEvent.press(taskToggle);
     });
+    expect(screen.getByTestId("specimen-task-toggle").props.accessibilityState?.checked).toBe(
+      true
+    );
+    expect(screen.getByText("✓")).toBeTruthy();
   });
 
   it("triggers onSignIn when sign-in button is pressed with callback prop", async () => {

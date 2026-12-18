@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, Pressable } from "react-native";
-import { fmtTime, type DayEntry } from "../../lib/daystitch";
+import { fmtTime, type DayEntry } from "../../lib/miniday";
 
 interface TaskCardProps {
   entry: DayEntry;

@@ -1,4 +1,4 @@
-import { sundayOf, weekLabel } from "./daystitch";
+import { sundayOf, weekLabel } from "./miniday";
 
 export interface AuthSpecimenDay {
   weekday: string;

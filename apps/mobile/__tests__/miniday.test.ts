@@ -4,7 +4,7 @@ import {
   isoDay,
   filterEntries,
   type DayEntry,
-} from "@/lib/daystitch";
+} from "@/lib/miniday";
 
 describe("sundaysOfMonth", () => {
   it("includes the Sunday containing the 1st of the month so no days are dropped", () => {

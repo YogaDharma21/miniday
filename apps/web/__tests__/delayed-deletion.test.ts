@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest"
 import { DelayedDeletionManager } from "@/lib/delayed-deletion"
-import type { DayEntry } from "@/lib/daystitch"
+import type { DayEntry } from "@/lib/miniday"
 
 describe("DelayedDeletionManager", () => {
   it("stages deletion and executes after delay", async () => {

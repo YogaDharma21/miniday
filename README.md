@@ -1,20 +1,23 @@
-# shadcn/ui monorepo template
+# MiniDay
 
-This is a Next.js monorepo template with shadcn/ui.
+Monorepo for the MiniDay daily timeline planner (`apps/web`, `apps/mobile`, `packages/core`, `packages/ui`).
 
-## Adding components
+## Apps & Packages
 
-To add components to your app, run the following command at the root of your `web` app:
+- `apps/web`: Next.js web application with Clerk auth and Convex backend
+- `apps/mobile`: Expo React Native mobile app
+- `packages/core`: Shared domain types, date utilities, and validation rules (`@workspace/core`)
+- `packages/ui`: Shared shadcn/ui components (`@workspace/ui`)
+
+## Adding UI components
+
+To add components to `packages/ui`, run from the repository root:
 
 ```bash
 pnpm dlx shadcn@latest add button -c apps/web
 ```
 
-This will place the ui components in the `packages/ui/src/components` directory.
-
-## Using components
-
-To use the components in your app, import them from the `ui` package.
+Import shared components in `apps/web`:
 
 ```tsx
 import { Button } from "@workspace/ui/components/button";

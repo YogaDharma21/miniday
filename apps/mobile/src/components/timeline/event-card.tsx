@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, Pressable } from "react-native";
-import { fmtRange, type DayEntry } from "../../lib/daystitch";
+import { fmtRange, type DayEntry } from "../../lib/miniday";
 
 interface EventCardProps {
   entry: DayEntry;

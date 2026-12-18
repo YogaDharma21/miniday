@@ -6,9 +6,9 @@ import {
   sortEntries,
   sundaysOfMonth,
   type DayEntry,
-} from "@/lib/daystitch"
+} from "@/lib/miniday"
 
-describe("daystitch lib", () => {
+describe("miniday lib", () => {
   it("formats and parses ISO dates symmetrically", () => {
     const d = new Date(2026, 9, 27)
     const s = isoDay(d)

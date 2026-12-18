@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Text, Pressable } from "react-native";
-import type { TimelineFilter } from "../../lib/daystitch";
+import type { TimelineFilter } from "../../lib/miniday";
 
 interface FilterBarProps {
   selected: TimelineFilter;

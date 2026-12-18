@@ -1,5 +1,5 @@
 import { makeFunctionReference } from "convex/server";
-import type { DayEntry, EntryType } from "./daystitch";
+import type { DayEntry, EntryType } from "./miniday";
 
 export type CreateEntryArgs = {
   date: string;

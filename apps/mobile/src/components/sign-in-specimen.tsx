@@ -47,7 +47,7 @@ export function SignInSpecimen({
         <View className="flex-row items-center gap-2.5">
           <DayStitchMark size={22} />
           <Text className="text-[11px] font-semibold uppercase tracking-[0.18em] text-foreground">
-            DAYSTITCH
+            MINIDAY
           </Text>
         </View>
         <Text
@@ -254,7 +254,7 @@ export function SignInSpecimen({
         style={{ paddingBottom: Math.max(insets.bottom, 20) }}
       >
         <Text className="text-[10px] font-semibold uppercase tracking-[0.16em] text-mineral-amber">
-          DAYSTITCH
+          MINIDAY
         </Text>
         <Text className="mt-1 mb-4 text-[26px] font-semibold tracking-[-0.03em] text-foreground">
           One continuous timeline

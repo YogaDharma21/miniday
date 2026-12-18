@@ -1,4 +1,4 @@
-import type { DayEntry } from "./daystitch"
+import type { DayEntry } from "./miniday"
 import type { Id } from "@/convex/_generated/dataModel"
 
 export interface DelayedDeletionOptions {
