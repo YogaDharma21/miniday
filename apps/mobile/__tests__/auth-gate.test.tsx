@@ -72,10 +72,22 @@ describe("AuthGate", () => {
       </AuthGate>
     );
 
-    expect(screen.getByText("Sign In to MiniDay")).toBeTruthy();
+    expect(screen.getByTestId("sign-in-view")).toBeTruthy();
+    expect(screen.getByText("One continuous timeline")).toBeTruthy();
     expect(screen.getByTestId("sign-in-button")).toBeTruthy();
-    expect(screen.getByText("Sign In with Google")).toBeTruthy();
+    expect(screen.getByText("Continue with Google")).toBeTruthy();
+    expect(screen.queryByText(/Month, week, and day/i)).toBeNull();
     expect(screen.queryByText("Protected Content")).toBeNull();
+
+    const taskToggle = screen.getByTestId("specimen-task-toggle");
+    expect(taskToggle.props.accessibilityState?.checked).toBe(false);
+    await act(async () => {
+      fireEvent.press(taskToggle);
+    });
+    expect(screen.getByTestId("specimen-task-toggle").props.accessibilityState?.checked).toBe(
+      true
+    );
+    expect(screen.getByText("✓")).toBeTruthy();
   });
 
   it("triggers onSignIn when sign-in button is pressed with callback prop", async () => {

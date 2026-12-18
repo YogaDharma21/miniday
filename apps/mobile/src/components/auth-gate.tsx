@@ -3,6 +3,7 @@ import { View, Text, Pressable, ActivityIndicator, Image } from "react-native";
 import { useConvexAuth } from "convex/react";
 import { useUser, useClerk, useSSO } from "@clerk/expo";
 import * as WebBrowser from "expo-web-browser";
+import { SignInSpecimen } from "./sign-in-specimen";
 
 WebBrowser.maybeCompleteAuthSession();
 
@@ -73,30 +74,7 @@ export function AuthGate({ children, onSignIn, onRetry }: AuthGateProps) {
   }
 
   if (!isAuthenticated) {
-    return (
-      <View className="flex-1 items-center justify-center bg-background p-6" testID="sign-in-view">
-        <View className="w-full max-w-sm rounded-3xl border border-border bg-card p-8 items-center shadow-2xl">
-          <Text className="text-2xl font-bold text-foreground tracking-tight">MiniDay</Text>
-          <Text className="mt-2 text-center text-sm text-muted-foreground">
-            Sign In to MiniDay
-          </Text>
-          <Pressable
-            testID="sign-in-button"
-            onPress={handleSignIn}
-            disabled={isSubmitting}
-            className="mt-6 w-full rounded-xl bg-foreground py-3.5 items-center active:opacity-90 disabled:opacity-50 shadow-xs"
-            accessibilityRole="button"
-            accessibilityLabel="Sign In with Google"
-          >
-            {isSubmitting ? (
-              <ActivityIndicator size="small" color="#08090b" />
-            ) : (
-              <Text className="font-semibold text-background">Sign In with Google</Text>
-            )}
-          </Pressable>
-        </View>
-      </View>
-    );
+    return <SignInSpecimen isSubmitting={isSubmitting} onSignIn={handleSignIn} />;
   }
 
   const userIdentifier =
